@@ -3,3 +3,6 @@
 output/
 *.gb
 __pycache__/
+Lecture_1.ipynb
+Lecture_2.ipynb
+Lecture_3.ipynb

@@ -1,0 +1,6 @@
+keras
+tensorflow
+matplotlib
+pydot
+graphviz
+PyQt
